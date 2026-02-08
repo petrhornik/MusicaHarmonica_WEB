@@ -1,0 +1,21 @@
+{
+    "navbar": {
+        "home": "Domů",
+        "about": "O nás",
+        "contact": "TDB"
+    },
+    
+    "homepage": {
+        "home": "Testovací zpráva na funkcionalitu jazyků."
+    },
+
+    "about": {
+        "title": "O nás",
+        "description": "Jsme společnost zaměřená na vývoj softwaru a poskytování kvalitních služeb našim zákazníkům."
+    },
+
+    "footer": {
+        "copyright": "© 2026 Musica Harmonica a Petr Horník. Všechna práva vyhrazena."
+    }
+
+}
